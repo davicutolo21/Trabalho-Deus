@@ -1,0 +1,73 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+body {
+ font-family: Georgia, serif;
+ background:  #f3e6d0;
+ display: flex;
+ justify-content: center;
+}
+.pagina {
+ width: 700px;
+ background: #b57a2a;
+ padding: 10px 20px 30px;
+}
+.menu {
+ background: #a62c2c;
+ padding: 6px 10px;
+ display: flex;
+ font-size: 14px;
+ gap: 20px;
+}
+.menu a {
+ color: #f2c04c;
+}
+h1 {
+ text-align: center;
+ font-size: 26px;
+ margin: 10px 0 20px;
+}
+h2 {
+ text-align: center;
+ font-size: 22px;
+ margin: 20px 0 10px;
+}
+.bloco,.texto-templo {
+ background: #b13a2f;
+ color: #f2c04c;
+ padding: 10px;
+ margin: 10px auto 20px;
+ border: 1px #7a1f1f;
+}
+.bloco {
+ display: flex;
+ align-items: center;
+ gap: 15px;
+}
+.bloco img {
+ width: 150px;
+ height: auto;
+}
+.bloco p,.texto-templo {
+ font-size: 14px;
+}
+.bloco-templo {
+ display: flex;
+ justify-content: center;
+ gap: 30px;
+ margin: 10px 0;
+}
+.bloco-templo img {
+ width: 180px;
+ height: auto;
+}
+.texto-templo {
+ width: 90%;
+}
+footer {
+ text-align: center;
+ margin-top: 30px;
+ font-size: 14px;
+}
